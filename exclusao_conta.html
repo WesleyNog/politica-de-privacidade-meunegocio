@@ -1,33 +1,206 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Exclusão de Conta – Meu Negócio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusão de Conta – Meu Negócio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0D47A1, #1976D2, #42A5F5);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 60px;
+            height: 60px;
+            opacity: 0.9;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 300;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0D47A1;
+            margin: 2rem 0 1rem 0;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #42A5F5;
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            margin: 1rem 0;
+            text-align: justify;
+        }
+
+        ol, ul {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+        }
+
+        ol li {
+            background: #f8f9fa;
+            padding: 0.8rem;
+            margin: 0.8rem 0;
+            border-radius: 5px;
+            border-left: 4px solid #42A5F5;
+        }
+
+        ul li {
+            background: #fff3e0;
+            padding: 0.8rem;
+            margin: 0.8rem 0;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+        }
+
+        a {
+            color: #1976D2;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            color: #0D47A1;
+            text-decoration: underline;
+        }
+
+        strong {
+            color: #0D47A1;
+        }
+
+        .contact-box {
+            background: linear-gradient(45deg, #e3f2fd, #f3e5f5);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #42A5F5;
+            margin: 2rem 0;
+        }
+
+        .footer {
+            background: #37474f;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            
+            .logo {
+                width: 50px;
+                height: 50px;
+            }
+            
+            .container {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
 </head>
 <body>
-  <h1>Exclusão de Conta – Meu Negócio</h1>
-  <p>Se você deseja excluir sua conta e seus dados do aplicativo <strong>Meu Negócio</strong>, siga os passos abaixo:</p>
+    <header class="header">
+        <div class="header-content">
+            <img src="logoMeuNegocio-SF.png" alt="Logo Meu Negócio" class="logo">
+            <!-- <svg class="logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="25" cy="25" r="20" fill="white" opacity="0.9"/>
+                <circle cx="75" cy="25" r="20" fill="white" opacity="0.9"/>
+                <circle cx="50" cy="65" r="20" fill="white" opacity="0.9"/>
+                <path d="M25 25 L50 65 L75 25" stroke="white" stroke-width="3" fill="none" opacity="0.7"/>
+            </svg> -->
+            <h1>Exclusão de Conta – Meu Negócio</h1>
+        </div>
+    </header>
 
-  <h2>Como excluir a conta:</h2>
-  <ol>
-    <li>Abra o aplicativo <strong>Meu Negócio</strong> em seu dispositivo.</li>
-    <li>Vá até o menu de configurações ou perfil.</li>
-    <li>Selecione a opção <strong>"Excluir conta"</strong>.</li>
-    <li>Confirme a exclusão para remover permanentemente sua conta e dados.</li>
-  </ol>
+    <div class="container">
+        <p>Se você deseja excluir sua conta e seus dados do aplicativo <strong>Meu Negócio</strong>, siga os passos abaixo:</p>
 
-  <h2>O que será excluído:</h2>
-  <ul>
-    <li>Seu e-mail, telefone e CPF (se informado)</li>
-    <li>Dados armazenados no Firebase relacionados ao seu perfil</li>
-  </ul>
+        <h2>Como excluir a conta:</h2>
+        <ol>
+            <li>Abra o aplicativo <strong>Meu Negócio</strong> em seu dispositivo.</li>
+            <li>Vá até o menu de configurações ou perfil.</li>
+            <li>Selecione a opção <strong>"Excluir conta"</strong>.</li>
+            <li>Confirme a exclusão para remover permanentemente sua conta e dados.</li>
+        </ol>
 
-  <h2>Dados que podem ser mantidos:</h2>
-  <p>Nenhum dado pessoal será mantido após a exclusão.</p>
+        <h2>O que será excluído:</h2>
+        <ul>
+            <li>Seu e-mail, telefone e CPF (se informado)</li>
+            <li>Dados armazenados no Firebase relacionados ao seu perfil</li>
+        </ul>
 
-  <h2>Contato:</h2>
-  <p>Se tiver qualquer problema com a exclusão, entre em contato:  
-  <a href="mailto:meunegocioflutter@gmail.com">meunegocioflutter@gmail.com</a></p>
+        <h2>Dados que podem ser mantidos:</h2>
+        <p>Nenhum dado pessoal será mantido após a exclusão.</p>
+
+        <div class="contact-box">
+            <h2 style="margin-top: 0; border: none; padding: 0;">Contato:</h2>
+            <p style="margin-bottom: 0;">Se tiver qualquer problema com a exclusão, entre em contato: 
+            <a href="mailto:meunegocioflutter@gmail.com">meunegocioflutter@gmail.com</a></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Meu Negócio. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
-
